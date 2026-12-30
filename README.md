@@ -15,10 +15,12 @@
 
 | Alinjivakkam: 0 of 6 essentials | Velachery: 6 of 6 essentials |
 |---|---|
-| ![Walking area from Alinjivakkam, with a 39-minute route to the nearest hospital or clinic](docs/img/walk-alinjivakkam.png) | ![Walking area from Velachery, with every essential in reach](docs/img/walk-velachery.png) |
-| Nearest hospital or clinic: **39 min** on foot | Nearest hospital or clinic: **4 min** on foot |
+| ![Walking area from Alinjivakkam, with a 39-minute route to the hospital closest in a straight line](docs/img/walk-alinjivakkam.png) | ![Walking area from Velachery, with every essential in reach](docs/img/walk-velachery.png) |
+| Quickest hospital or clinic to reach: **36 min** on foot | Quickest hospital or clinic to reach: **4 min** on foot |
 
 The teal shape is the real 15-minute walk. The dashed circle is how far you'd get in a straight line.
+
+The map routes to the hospital or clinic that is closest in a straight line, which isn't always the quickest to reach. In Alinjivakkam that route takes 39 minutes, but another hospital is 36 minutes away.
 
 ## What the map shows
 
@@ -63,6 +65,14 @@ Both numbers are medians of 35 pedestrian routes from Amazon Location, each from
 - **The pace matters most.** My first version assumed 80 m/min and gave 988,000 people. The routed pace gave 1.6 million.
 - **It's a routing service's pace,** not a measurement of people walking in Chennai.
 - **The same routes set the model and check it,** so 34 of 35 is a consistency check, not independent validation.
+
+## Where would new clinics help most?
+
+[`next_clinics.py`](pipeline/next_clinics.py) picks the ten spots that would bring the most people within 15 minutes. The straight-line model promises **239,000** people. On real streets the same ten spots reach **128,000**.
+
+![Ten possible clinic sites: every one reaches fewer people on real streets than the model promises](docs/img/next-clinics-chart.png)
+
+Treat them as places to check, not places to build: at least one gap is probably a clinic missing from the data. The street results are in [`next_clinics_street_check.json`](pipeline/next_clinics_street_check.json).
 
 ## Limits
 
