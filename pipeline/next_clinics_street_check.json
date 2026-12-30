@@ -1,0 +1,118 @@
+{
+ "checked": "2026-12-31",
+ "method": "Amazon Location Routes v2, pedestrian. people_streets: people now beyond an estimated 15 minutes who live inside the real 15-minute walking area (CalculateIsolines), assuming people are spread evenly inside each hexagon; each person counted once. nearest_by_street: fastest walk among the 8 hospitals or clinics closest in a straight line (CalculateRoutes).",
+ "people_model_total": 238938,
+ "people_streets_total": 127794,
+ "sites": [
+  {
+   "cell": "89618c4e1a7ffff",
+   "area": "Keelkattalai",
+   "lat": 12.95598,
+   "lon": 80.17527,
+   "people_model": 29073,
+   "people_streets": 23524,
+   "nearest_by_line_m": 834,
+   "nearest_by_line_walk_min": 17.9,
+   "nearest_by_street_walk_min": 17.9
+  },
+  {
+   "cell": "89618eb23cbffff",
+   "area": "Ward 30",
+   "lat": 13.14919,
+   "lon": 80.23155,
+   "people_model": 26468,
+   "people_streets": 18295,
+   "nearest_by_line_m": 1008,
+   "nearest_by_line_walk_min": 28.6,
+   "nearest_by_street_walk_min": 24.7
+  },
+  {
+   "cell": "89618c4e12bffff",
+   "area": "Moovarasampettai",
+   "lat": 12.96791,
+   "lon": 80.17495,
+   "people_model": 26157,
+   "people_streets": 14224,
+   "nearest_by_line_m": 1146,
+   "nearest_by_line_walk_min": 29.2,
+   "nearest_by_street_walk_min": 24.8
+  },
+  {
+   "cell": "89618eb003bffff",
+   "area": "Alinjivakkam",
+   "lat": 13.18527,
+   "lon": 80.20462,
+   "people_model": 25559,
+   "people_streets": 10986,
+   "nearest_by_line_m": 1221,
+   "nearest_by_line_walk_min": 26.3,
+   "nearest_by_street_walk_min": 26.3
+  },
+  {
+   "cell": "89618eb0587ffff",
+   "area": "Ward 25",
+   "lat": 13.15276,
+   "lon": 80.20626,
+   "people_model": 24360,
+   "people_streets": 4832,
+   "nearest_by_line_m": 1343,
+   "nearest_by_line_walk_min": 27.7,
+   "nearest_by_street_walk_min": 27.7
+  },
+  {
+   "cell": "89618eb34c7ffff",
+   "area": "Kargil Nagar",
+   "lat": 13.16683,
+   "lon": 80.2933,
+   "people_model": 22783,
+   "people_streets": 13888,
+   "nearest_by_line_m": 922,
+   "nearest_by_line_walk_min": 52.7,
+   "nearest_by_street_walk_min": 34.2
+  },
+  {
+   "cell": "89618eb0467ffff",
+   "area": "Vadaperumbakkam",
+   "lat": 13.17534,
+   "lon": 80.21984,
+   "people_model": 22578,
+   "people_streets": 9494,
+   "nearest_by_line_m": 1255,
+   "nearest_by_line_walk_min": 34.1,
+   "nearest_by_street_walk_min": 34.1
+  },
+  {
+   "cell": "89618eb04b3ffff",
+   "area": "Manjampakkam",
+   "lat": 13.15902,
+   "lon": 80.22499,
+   "people_model": 21498,
+   "people_streets": 12883,
+   "nearest_by_line_m": 2240,
+   "nearest_by_line_walk_min": 48.1,
+   "nearest_by_street_walk_min": 46.4
+  },
+  {
+   "cell": "89618c49903ffff",
+   "area": "Ward 41",
+   "lat": 13.1226,
+   "lon": 80.27792,
+   "people_model": 20484,
+   "people_streets": 11469,
+   "nearest_by_line_m": 816,
+   "nearest_by_line_walk_min": 24.8,
+   "nearest_by_street_walk_min": 20.4
+  },
+  {
+   "cell": "89618eb2e63ffff",
+   "area": "Kathirvedu",
+   "lat": 13.14638,
+   "lon": 80.1962,
+   "people_model": 19978,
+   "people_streets": 8201,
+   "nearest_by_line_m": 1108,
+   "nearest_by_line_walk_min": 24.8,
+   "nearest_by_street_walk_min": 24.8
+  }
+ ]
+}
