@@ -1,9 +1,12 @@
 # How far is help? Chennai on foot
 
+> 🏆 **Winner, AWS Builder Center Weekend Challenge: Map it.** One of [five winning projects](https://builder.aws.com/build/hackathons/e7a301ea-4d84-3b9e-95be-7340a70f7781/weekend-challenge-map-it?tab=winners).
+
 **About 1.6 million people in and around Chennai live more than a 15-minute walk from the nearest hospital or clinic.** This map shows where they live. Click any spot and Amazon Location Service draws the real 15-minute walk from there, then counts the essentials inside it.
 
 **Live map:** http://reachmapbucket.s3-website-us-east-1.amazonaws.com
-**Built for:** AWS Builder Center Weekend Challenge, "Map it" (Oct 30 – Nov 2, 2026)
+**Built for:** AWS Builder Center Weekend Challenge, "Map it" (Oct 30 – Nov 2, 2026)  
+**Project write-up:** [AWS Builder Center](https://builder.aws.com/project/3LXqx4wXIKcxPOhmQIYUsXAETKb/how-far-is-help-i-mapped-every-15-minute-walk-in-chennai-with-amazon-location-service)
 
 ## What you can do on it
 
